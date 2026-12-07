@@ -1,0 +1,293 @@
+	/* texte courant */
+	BODY {
+	color : black;
+	font-family : arial;
+	font-size: medium;
+	text-align: left;
+	background-color : #E6E6FA;
+	margin : auto;
+	
+}
+
+
+
+H1 /* grand  tittre*/
+{
+	font-family : Arial;
+	font-size: 22;
+	color : purple;
+	text-align: center;
+}
+
+H2  /*titre moyen*/
+{
+	font-size: medium;
+	color: Navy;
+	text-align: center;
+	
+}
+
+h3 /*propositions*/
+{
+	font-size: small;
+	color: Black;
+}
+h4/* commentaires en noir*/
+{
+	font-size:small;
+	color: Black;
+}
+a:img /* Toutes les images contenues dans un lien */
+	{
+ 	  border: none; /* Pas de bordure */
+	}
+	
+	
+table /format d'une table
+{
+	width : 900 px;
+	margin-right : auto;
+	margin-left:auto;
+}
+
+
+th /* Les cellules d'en-tête d'un tableau*/
+	{
+	height: 2cm;
+	font-family: serif;
+	text-align : left;
+	padding-left : 8px;
+	padding-right : 8px;
+	padding-bottom : 8px;
+	padding-top : 8px;
+}
+
+td /* Les cellules normales du tableau*/
+	{
+	font-family: serif;
+	text-align : center;
+	color : #282828;
+	padding-left : 8px;
+	padding-right : 8px;
+	padding-bottom : 8px;
+	padding-top : 8px;
+	vertical-align : top;
+}
+	
+
+input 
+{
+	color: Black;
+}
+
+#Haut
+{	height: 190 px;
+	width: 900px;
+	text-align:left;
+	background: url(images/application/banniereArto.jpg) no-repeat center;
+	font-family: Arial, "Arial Black";
+	color: purple;
+	font-size: 22;
+	margin : auto;
+	
+}
+
+
+#ConnexionHaut
+{
+	
+	padding-top : 160px;
+	padding-right : 150px;
+	float : right;
+	width: : 900 px;
+	margin : auto;
+		
+}
+#ConnexionHaut A:link {
+	color : purple;
+	font-size : medium;
+	font-style : normal;
+	font-weight : bolder;
+	}
+
+#MenuHaut
+{	
+	padding-top:190px;
+	width: 900px;
+	height: 30px;
+	margin:auto;	
+	font-size: 18;
+}
+
+#MenuHaut li
+{
+	display:block;
+	border-style:solid;
+	border-width:0px;
+	padding-left:5px;
+	padding-right:5px;
+	padding-top:3px;
+	padding-bottom:0px;
+	border-radius: 8px 8px 8px 8px;
+	background:url(images/application/bouton_menu_haut.gif) no-repeat;
+	width:131px;
+	height:28px;
+	margin-right:1px;
+	float:left;
+	text-align:center;
+}
+
+#MenuHaut A:link {
+	color : black;
+	font-size : medium;
+	font-style : normal;
+	font-weight : bolder;
+	text-decoration: none;
+}
+#MenuHaut A:active {
+	color : #844;
+}
+
+#Corps
+{
+	padding-top:30px;
+	padding-bottom:80px;
+}
+
+#liste
+{
+	
+	padding-left:60 px;
+	
+}
+
+#Oeuvres table
+{
+	width : 900 px;
+	margin :auto;
+}
+#Oeuvres img  /* images*/
+	{
+	width : 75%;
+	height : 75%
+	}
+
+	
+#panier
+{
+	width : 900 px;
+
+}
+	
+#panier table
+{
+	margin :auto;
+}	
+
+#panier td
+{
+	text-align : center;
+}	
+
+#Panier  img  /* images*/
+	{
+	width : 40%;
+	height :40%;
+	}
+	
+
+
+#Panier A:link {
+	text-align : center;
+	padding-left : 20px;
+}
+
+	
+#OeuvresArtiste table
+{
+	width : 900 px;
+	margin :auto;
+}
+
+#OeuvresArtiste img
+{
+float : left
+}
+
+
+#ConnexionAdh table
+{
+text-align : left;
+margin-left:auto;
+margin-right:auto;
+width:50%;
+}
+
+#ConnexionAdh td
+{
+text-align : left;
+}
+#ConnexionAdh th
+{
+text-align : center;
+border: none;
+
+}
+
+#ConnexionAdh input[type=submit]
+{
+   display : block;
+   float : center;
+   text-align:center;
+}
+
+#BasPages
+{
+	width : 900 px;
+	text-align:center;
+	color : purple;
+}
+#BasPages a:link
+{
+	margin-left:auto;
+	margin-right : auto;
+}
+#BasPages  table
+{
+	border-width:1px;
+	border-style:solid;
+	border-color:purple;
+	width = 900px;
+	margin :auto;
+}	
+
+#BasPages  td
+{
+	text-align : left;
+}	
+
+
+
+#HautResa  table
+{
+
+	border-style:none;
+	width = 900px;
+	margin :auto;
+}	
+
+#HautResa   td
+{
+	text-align : left;
+}	
+
+#HautResa img  /* images*/
+	{
+	width : 60%;
+	height : 60%;
+	}
+
+#selectformat2
+	{
+	
+	}	
